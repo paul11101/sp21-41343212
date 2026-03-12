@@ -1,6 +1,7 @@
 /** Class that prints the Collatz sequence starting from a given number.
  *  @author YOUR NAME HERE
  */
+//2026-03-12
 public class Collatz {
 
     /** Buggy implementation of nextNumber! */
